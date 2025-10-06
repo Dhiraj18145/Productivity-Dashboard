@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Productivity Dashboard</title>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<header class="header">
+    <h1>Productivity Dashboard</h1>
+    <button id="toggleThemeBtn" class="btn">🌙 Toggle Theme</button>
+</header>
+
+<main class="dashboard">
+    <!-- To-Do List -->
+    <section class="card" id="todoWidget">
+    <h2>✅ To-Do List</h2>
+    <div class="todo-input">
+        <input id="todoInput" placeholder="Add a new task..." />
+        <button id="addTodoBtn" class="btn primary">Add</button>
+    </div>
+    <ul id="todoList"></ul>
+    </section>
+
+    <!-- Pomodoro Timer -->
+    <section class="card" id="timerWidget">
+    <h2>⏳ Pomodoro Timer</h2>
+    <div id="timerDisplay">25:00</div>
+    <div class="timer-controls">
+        <button id="startTimer" class="btn primary">Start</button>
+        <button id="resetTimer" class="btn">Reset</button>
+    </div>
+    </section>
+
+    <!-- Notes -->
+    <section class="card" id="notesWidget">
+    <h2>📝 Notes</h2>
+    <textarea id="notesArea" rows="8" placeholder="Write your notes here..."></textarea>
+    </section>
+
+    <!-- Weather -->
+    <section class="card" id="weatherWidget">
+    <h2>🌦️ Weather</h2>
+    <input id="cityInput" placeholder="Enter city..." />
+    <button id="getWeatherBtn" class="btn">Get Weather</button>
+    <div id="weatherResult"></div>
+    </section>
+</main>
+
+<script src="app.js"></script>
+</body>
+</html>
